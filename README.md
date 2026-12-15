@@ -23,7 +23,7 @@ Fair, auditable Instagram giveaway draws for Martin pre Vás, from a locked and 
 
 ### Leadership & community
 
-- **Pre Vás**: I lead Martin pre Vás, a youth-run local news and community events group in Slovakia, and build its websites.
+- **[Pre Vás](https://github.com/milansmiesko/pre-vas-showcase)**: I lead Martin pre Vás, a youth-run local news and community events group in Slovakia, and build its websites.
 - **Fontys**: member of the Central Participation Council (2026–2027) and Fontys Foundation Student Ambassador.
 - **Microsoft Student Trainee Center** graduate (2024–2025).
 - **M8Find**: system integrator in an Erasmus+ team of six students from three countries building a search-and-rescue sensing prototype.
